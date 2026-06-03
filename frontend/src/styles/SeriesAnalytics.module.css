@@ -1,0 +1,327 @@
+.seriesAnalytics {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+
+/* Highlight Cards */
+.highlightGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.highlightCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.highlightHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.highlightLabel {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.highlightTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.highlightMeta {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.highlightIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* KPI */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+/* Table */
+.tableWrapper {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tableHeader {
+  padding: 18px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tableHeader h3 {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.desktopTable table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.desktopTable th {
+  background: #f9fafb;
+  color: #6b7280;
+  font-size: 13px;
+  text-align: center;
+  padding: 12px 16px;
+  font-weight: 500;
+}
+
+.desktopTable td {
+  padding: 17px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.paid {
+  /* background: rgba(220, 47, 92, 0.1); */
+  color: #dc2f5c;
+}
+
+.free {
+  /* background: #f3f4f6; */
+  color: #6b7280;
+}
+
+.engagementWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.progress {
+  width: 60px;
+  height: 8px;
+  background: #f3f4f6;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #dc2f5c;
+  border-radius: 999px;
+}
+
+.revenue {
+  font-weight: 600;
+  color: #16a34a;
+}
+
+.viewBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  color: #DC2F5C;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.viewBtn:hover {
+  color: #c2185b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .desktopTable {
+    overflow-x: auto;
+  }
+}
+
+
+/* ================= KPI CARD ================= */
+
+.kpiCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s ease;
+}
+
+.kpiCard:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.kpiCardInner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.kpiContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.kpiLabel {
+  font-size: 11px;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.kpiValue {
+  font-size: 25px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kpiChangeRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kpiTrendUp,
+.kpiTrendDown {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.kpiTrendUp {
+  color: #16a34a;
+}
+
+.kpiTrendDown {
+  color: #ef4444;
+}
+
+.kpiChange {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.positive {
+  color: #16a34a;
+}
+
+.negative {
+  color: #ef4444;
+}
+
+.neutral {
+  color: #6b7280;
+}
+
+.kpiIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.kpiIconSvg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .kpiCard {
+    padding: 20px;
+  }
+
+  .kpiIcon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .kpiIconSvg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.blackColor {
+  color: #101828;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.header {
+  padding: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.noDataContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  background-color: transparent;
+  min-height: 250px;
+  gap: 16px;
+}
+
+.noDataIcon {
+  color: #94a3b8;
+  width: 64px;
+  height: 64px;
+  opacity: 0.8;
+}
+
+.noDataText {
+  color: #1e293b;
+  font-size: 18px;
+  font-weight: 600;
+}

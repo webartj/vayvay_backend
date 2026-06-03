@@ -1,0 +1,110 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+/* Disabled */
+.button:disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+/* Focus */
+.button:focus-visible {
+  box-shadow: 0 0 0 3px rgba(232, 58, 87, 0.25);
+}
+
+/* ================= VARIANTS ================= */
+
+/* Default */
+.default {
+  background: #e83a57;
+  color: #ffffff;
+}
+
+.default:hover {
+  background: #d7324d;
+}
+
+/* Destructive */
+.destructive {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.destructive:hover {
+  background: #b91c1c;
+}
+
+/* Outline */
+.outline {
+  background: #ffffff;
+  border: 1px solid #E4E7EC;
+  color: #101828;
+}
+
+.outline:hover {
+  background: #f9fafb;
+}
+
+/* Secondary */
+.secondary {
+  background: #f2f4f7;
+  color: #101828;
+}
+
+.secondary:hover {
+  background: #e4e7ec;
+}
+
+/* Ghost */
+.ghost {
+  background: transparent;
+  color: #101828;
+}
+
+.ghost:hover {
+  background: #f2f4f7;
+}
+
+/* Link */
+.link {
+  background: transparent;
+  color: #e83a57;
+  text-decoration: underline;
+  padding: 0;
+}
+
+/* ================= SIZES ================= */
+
+.defaultSize {
+  height: 36px;
+  padding: 0 16px;
+}
+
+.sm {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+.lg {
+  height: 40px;
+  padding: 0 24px;
+}
+
+.icon {
+  height: 36px;
+  width: 36px;
+  padding: 0;
+}

@@ -1,0 +1,102 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Grid Layouts */
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.gridResponsive2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 992px) {
+  .grid2,
+  .grid3,
+  .gridResponsive2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Spacing */
+.mt4 {
+  margin-top: 16px;
+}
+
+.mt3 {
+  margin-top: 12px;
+}
+
+/* Input Styling */
+.input {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 13px;
+  background: #ffffff;
+  border: 1px solid #E4E7EC;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.input:focus {
+  border-color: #6C5CE7;
+  box-shadow: 0 0 0 2px rgba(108, 92, 231, 0.1);
+}
+
+/* Small text */
+.helperText {
+  font-size: 11px;
+  color: #667085;
+  margin-top: 6px;
+}
+
+/* Card box inside */
+.innerBox {
+  padding: 12px;
+  background: #F8F9FC;
+  border-radius: 8px;
+  border: 1px solid #E4E7EC;
+}
+
+/* Save Button Wrapper */
+.saveWrapper {
+  display: flex;
+  justify-content: flex-end;
+  position: sticky;
+  bottom: 24px;
+}
+
+/* Watermark upload */
+.fileBtn {
+  padding: 8px 16px;
+  background: #ffffff;
+  border: 1px solid #E4E7EC;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.fileBtn:hover {
+  background: #F8F9FC;
+  border-color: #6C5CE7;
+}
+
+.previewImg {
+  max-width: 100%;
+  height: auto;
+}

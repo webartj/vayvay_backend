@@ -1,0 +1,252 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+
+.kpiGrid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.chartGrid {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 1024px) {
+  .chartGrid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.chartSubtitle {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.tableSubtitle {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 0px;
+}
+
+.chartContainer {
+  height: 300px;
+  width: 100%;
+  position: relative;
+}
+
+.legend {
+  margin-top: 12px;
+}
+
+.legendRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.legendLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.legendText {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.legendValue {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.chartCenterText {
+  font-size: 24px;
+  font-weight: 700;
+  fill: #111827;
+}
+
+.tableCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tableHeader {
+  padding: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: center;
+  padding: 12px 20px;
+  font-size: 13px;
+  color: #6b7280;
+  background: #f9fafb;
+  font-weight: 500;
+}
+
+.table td {
+  padding: 17px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+  text-align: center;
+}
+
+.green {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.progressWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.progressBg {
+  width: 120px;
+  height: 8px;
+  background: #f3f4f6;
+  border-radius: 999px;
+}
+
+.progress {
+  height: 100%;
+  background: #dc2f5c;
+  border-radius: 999px;
+}
+
+.bottomGrid {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .bottomGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.gradientCard {
+  border-radius: 8px;
+  padding: 24px;
+  color: white;
+}
+
+.pink {
+  background: linear-gradient(to bottom right, #dc2f5c, #c2185b);
+}
+
+.orange {
+  background: linear-gradient(to bottom right, #f97316, #ea580c);
+}
+
+.bottomTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 12px;
+}
+
+.smallLabel {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.bigValue {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  opacity: 0.6;
+}
+
+.desc {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.mobileOnly {
+  display: block;
+}
+
+.desktopOnly {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .mobileOnly {
+    display: none;
+  }
+
+  .desktopOnly {
+    display: block;
+  }
+}
+
+.noDataContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  background-color: transparent;
+  min-height: 250px;
+  gap: 16px;
+}
+
+.noDataIcon {
+  color: #94a3b8;
+  width: 64px;
+  height: 64px;
+  opacity: 0.8;
+}
+
+.noDataText {
+  color: #1e293b;
+  font-size: 18px;
+  font-weight: 600;
+}

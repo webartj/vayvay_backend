@@ -1,0 +1,116 @@
+/* Global Table Styles extracted from UserManagement.module.css */
+
+.tableCard {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    margin-bottom: 24px;
+    overflow: hidden;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.thead {
+    background: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.th {
+    text-align: left;
+    padding: 12px 24px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    color: #6b7280 !important;
+    text-transform: capitalize !important;
+}
+
+.tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.tr:hover {
+    background: #f9fafb;
+}
+
+.td {
+    padding: 16px 24px !important;
+    font-size: 14px !important;
+    color: #374151 !important;
+}
+
+/* Pagination Footer */
+.pagination {
+    border-top: 1px solid #e5e7eb;
+    padding: 16px 24px;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    background: #fff;
+}
+
+.paginationText {
+    color: #6b7280;
+    font-size: 14px;
+    margin: 0;
+}
+
+.pageButton {
+    padding: 6px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    color: #374151;
+    margin: 0 4px;
+    transition: all 0.2s ease;
+}
+
+.pageButton:hover {
+    background: #f9fafb;
+}
+
+.pageActive {
+    background: #dc2f5c !important;
+    color: white !important;
+    border-color: #dc2f5c !important;
+}
+
+/* For react-js-pagination integration - Nesting under .pagination to keep selectors "pure" */
+.pagination :global(.pagination-controls) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pagination :global(.page-item) {
+    list-style: none;
+}
+
+.pagination :global(.page-link) {
+    padding: 6px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    color: #374151;
+    text-decoration: none;
+    display: inline-block;
+    min-width: 38px;
+    text-align: center;
+}
+
+.pagination :global(.page-item.active .page-link) {
+    background: #dc2f5c;
+    color: white;
+    border-color: #dc2f5c;
+}
+
+.pagination :global(.page-item:hover .page-link:not(.active)) {
+    background: #f9fafb;
+}

@@ -1,0 +1,132 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #101828;
+}
+
+.required {
+  color: #F04438;
+  margin-left: 4px;
+}
+
+.tooltipIcon {
+  color: #667085;
+  cursor: pointer;
+  position: relative;
+  display: inline-flex;
+}
+
+.tooltipBox {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  background: #101828;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  max-width: 200px;
+  display: none;
+  z-index: 10;
+}
+
+.tooltipIcon:hover .tooltipBox {
+  display: block;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #667085;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  font-size: 14px;
+  background: var(--color-bg-white, #ffffff);
+  border: 1px solid var(--color-border, #E4E7EC);
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+  color: var(--color-text-primary, #101828);
+}
+
+.input::placeholder {
+  color: var(--color-text-secondary, #667085);
+}
+
+.inputWithIcon {
+  padding-left: 36px;
+}
+
+.passwordInput {
+  padding-right: 40px;
+}
+
+.input:focus {
+  border-color:  #e83160;
+  /* box-shadow: 0 0 0 2px rgba(232, 49, 96, 0.1); */
+}
+
+.inputError .input {
+  border-color: #F04438;
+}
+
+.inputError .input:focus {
+  box-shadow: 0 0 0 2px rgba(240, 68, 56, 0.1);
+}
+
+.passwordToggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: #667085;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.passwordToggle:hover {
+  background: #f2f4f7;
+  color: #101828;
+}
+
+.errorMessage {
+  font-size: 12px;
+  color: #F04438;
+  margin-top: 4px;
+}
+
+.helper {
+  font-size: 11px;
+  color: #667085;
+  margin-top: 4px;
+}

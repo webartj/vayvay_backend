@@ -1,0 +1,150 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Profile Layout */
+.profileRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+@media (max-width: 992px) {
+  .profileRow {
+    flex-direction: column;
+  }
+}
+
+/* Avatar Section */
+.avatarSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e83a57, #cf314c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 8px 20px rgba(232, 58, 87, 0.25);
+}
+
+.avatarNote {
+  font-size: 12px;
+  color: #667085;
+  text-align: center;
+  max-width: 200px;
+}
+
+/* Info Section */
+.profileInfo {
+  flex: 1;
+}
+
+.userHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.userName {
+  font-size: 20px;
+  font-weight: 600;
+  color: #101828;
+}
+
+.roleBadge {
+  margin-top: 6px;
+  background: #e83a57;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Grid */
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Password Section */
+.passwordWrapper {
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.passwordInfo {
+  padding: 16px;
+  background: #F8F9FC;
+  border: 1px solid #E4E7EC;
+  border-radius: 10px;
+}
+
+.passwordTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #101828;
+  margin-bottom: 8px;
+}
+
+.passwordList {
+  font-size: 12px;
+  color: #667085;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.passwordItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #667085;
+}
+
+/* Buttons */
+.primaryBtn {
+  background: #e83a57;
+  color: white;
+}
+
+.primaryBtn:hover {
+  background: #cf314c;
+}
+
+.saveWrapper {
+  display: flex;
+  justify-content: flex-end;
+  position: sticky;
+  bottom: 24px;
+}

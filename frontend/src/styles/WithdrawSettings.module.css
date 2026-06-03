@@ -1,0 +1,132 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Grid */
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 992px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Card Box (right side conversion box) */
+.infoBox {
+  background: #ffffff;
+  border: 1px solid #E4E7EC;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.infoTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #101828;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.infoItem {
+  padding: 12px;
+  background: #F8F9FC;
+  border-radius: 8px;
+  border: 1px solid #E4E7EC;
+  font-size: 13px;
+  color: #667085;
+}
+
+.infoItem strong {
+  color: #101828;
+}
+
+/* Table */
+.tableWrapper {
+  border: 1px solid #E4E7EC;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.thead {
+  background: #F8F9FC;
+}
+
+.th {
+  font-size: 12px;
+  font-weight: 600;
+  color: #667085;
+  text-transform: uppercase;
+  padding: 14px;
+  text-align: left;
+}
+
+.td {
+  padding: 14px;
+  font-size: 14px;
+  color: #667085;
+  border-top: 1px solid #F2F4F7;
+}
+
+.nameCell {
+  font-weight: 500;
+  color: #101828;
+}
+
+.iconBox {
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  border: 1px solid #E4E7EC;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+/* Details */
+.detailItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #667085;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.pageBtnActive {
+  background: #e83a57;
+  color: white;
+}
+
+.pageBtnActive:hover {
+  background: #cf314c;
+}
+
+/* Save Button */
+.saveWrapper {
+  display: flex;
+  justify-content: flex-end;
+  position: sticky;
+  bottom: 24px;
+}
